@@ -472,7 +472,7 @@ class Settings(
         ),
         CMSFieldOverride(exclude=True),
         # renovate: datasource=npm depName=@sveltia/cms
-    ] = "0.273.1"
+    ] = "5.6.1"
 
     # Dirs
     source_dir: Annotated[
