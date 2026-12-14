@@ -89,7 +89,11 @@ Changelog = "https://github.com/ewjoachim/daily-writing/releases"
 daily-writing = "daily_writing.__main__:main"
 
 [dependency-groups]
-lint = ["basedpyright", "ruff"]
+lint = [
+    "basedpyright",
+    "ruff",
+    "zizmor",
+]
 test = ["pytest", "pytest-cov", "pytest-httpx"]
 
 
