@@ -40,43 +40,43 @@ classifiers = [
 ]
 dependencies = [
     # HTML:
-    "htpy>=25.10.0",
+    "htpy",
     # In&out
-    "jsonschema>=4.25.1",
-    "pydantic>=2.12.4",
-    "pydantic-extra-types[pycountry]>=2.10.6",
-    "pydantic-settings>=2.12.0",
+    "jsonschema",
+    "pydantic",
+    "pydantic-extra-types[pycountry]",
+    "pydantic-settings",
     # Fonts:
-    "brotli>=1.1.0",
-    "httpx>=0.28.1",
-    "fonttools>=4.60.1",
+    "brotli",
+    "httpx",
+    "fonttools",
     # Social cards:
-    "pillow>=11.3.0",
-    "numpy>=2.3.4",
+    "pillow",
+    "numpy",
     # RSS:
-    "feedgen>=1.0.0",
+    "feedgen",
     # i18n
-    "tzlocal>=5.3.1",
-    "babel>=2.17.0",
-    "langcodes>=3.5.1",
+    "tzlocal",
+    "babel",
+    "langcodes",
     # Markdown
-    "python-frontmatter>=1.1.0",
-    "pyyaml>=6.0.3",
-    "flowmark>=0.6.1",
-    "markdown-it-py[plugins]>=4.0.0",
+    "python-frontmatter",
+    "pyyaml",
+    "flowmark",
+    "markdown-it-py[plugins]",
     # URL management
-    "yarl>=1.24.2",
+    "yarl",
     # General utilities
-    "typing-extensions>=4.15.0",
-    "tinycss2>=1.5.1",
+    "typing-extensions",
+    "tinycss2",
 ]
 [project.optional-dependencies]
 server = [
-    "fastapi>=0.121.0",
-    "pdbpp>=0.11.7",
-    "uvicorn>=0.38.0",
-    "watchfiles>=1.1.1",
-    "websockets>=15.0.1",
+    "fastapi",
+    "pdbpp",
+    "uvicorn",
+    "watchfiles",
+    "websockets",
 ]
 
 [project.urls]
@@ -89,8 +89,8 @@ Changelog = "https://github.com/ewjoachim/daily-writing/releases"
 daily-writing = "daily_writing.__main__:main"
 
 [dependency-groups]
-lint = ["basedpyright>=1.39.6", "ruff>=0.13.3"]
-test = ["pytest>=0.13.3", "pytest-cov>=7.1.0", "pytest-httpx>=0.36.2"]
+lint = ["basedpyright", "ruff"]
+test = ["pytest", "pytest-cov", "pytest-httpx"]
 
 
 [tool.basedpyright]
