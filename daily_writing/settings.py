@@ -227,7 +227,7 @@ def _default_site_name(data: dict[str, Any]) -> str:
     name = project.get("name")
     if name:
         return _slug_to_title(name)
-    src_dir = data.get("source_dir", pathlib.Path("."))
+    src_dir = data.get("source_dir", pathlib.Path())
     return _slug_to_title(pathlib.Path(str(src_dir)).resolve().name)
 
 
@@ -481,7 +481,7 @@ class Settings(
             description="Directory containing the source files for the website"
         ),
         CMSFieldOverride(exclude=True),
-    ] = pathlib.Path(".")
+    ] = pathlib.Path()
 
     build_dir: Annotated[
         pydantic.DirectoryPath | pydantic.NewPath,
